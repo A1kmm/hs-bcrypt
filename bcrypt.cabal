@@ -28,7 +28,7 @@ Library
                , bytestring >= 0.9
                , data-default >= 0.6.0
                , entropy < 0.5
-               , memory >= 0.9 && < 1.0
+               , ram >= 0.19 && < 1.0
 
 source-repository head
   type: git
